@@ -1,0 +1,269 @@
+{
+  "contractVersion": 1,
+  "packageName": "com.kevinplayvr.winterglobe",
+  "components": [
+    {
+      "contractId": "attachment:ce552b51a99582c6",
+      "semanticAnchor": "ce552b51a99582c6",
+      "kind": "attachment",
+      "source": {
+        "file": "app/src/main/java/com/example/santadoormr/pa7c92e14/content/HomeStage.kt",
+        "line": 254,
+        "endLine": 270,
+        "symbol": "attachWorldPanelsAndAccessibility"
+      },
+      "semanticId": "scene.hud_panel",
+      "label": "平安夜圣诞传送门控制面板",
+      "runtimeSelector": {
+        "semanticId": "scene.hud_panel"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [
+        {
+          "key": "对齐眼前墙面放置门框",
+          "parameters": []
+        },
+        {
+          "key": "切换圣诞角色",
+          "parameters": []
+        },
+        {
+          "key": "重新选门",
+          "parameters": []
+        }
+      ],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "hudEntity",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true,
+        "actionHandlers": [
+          {
+            "key": "对齐眼前墙面放置门框",
+            "body": "{\r\n                        controller.alignDoorToCurrentGaze()\r\n                        true\r\n                    }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          },
+          {
+            "key": "切换圣诞角色",
+            "body": "{\r\n                        controller.toggleCharacterType()\r\n                        true\r\n                    }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          },
+          {
+            "key": "重新选门",
+            "body": "{\r\n                        controller.resetToDoorSelection()\r\n                        true\r\n                    }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "contractId": "attachment:252d1b1e817c6070",
+      "semanticAnchor": "252d1b1e817c6070",
+      "kind": "attachment",
+      "source": {
+        "file": "app/src/main/java/com/example/santadoormr/pa7c92e14/content/HomeStage.kt",
+        "line": 292,
+        "endLine": 300,
+        "symbol": "attachWorldPanelsAndAccessibility"
+      },
+      "semanticId": "scene.greeting_panel",
+      "label": "圣诞老人祝福语面板",
+      "runtimeSelector": {
+        "semanticId": "scene.greeting_panel"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [
+        {
+          "key": "重播祝福语音",
+          "parameters": []
+        }
+      ],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "bubbleEntity",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true,
+        "actionHandlers": [
+          {
+            "key": "重播祝福语音",
+            "body": "{\r\n                        controller.soundDirector.playSantaGreeting()\r\n                        true\r\n                    }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "contractId": "attachment:42f2a85a1836dd00",
+      "semanticAnchor": "42f2a85a1836dd00",
+      "kind": "attachment",
+      "source": {
+        "file": "app/src/main/java/com/example/santadoormr/pa7c92e14/content/HomeStage.kt",
+        "line": 322,
+        "endLine": 330,
+        "symbol": "attachWorldPanelsAndAccessibility"
+      },
+      "semanticId": "scene.sky_merry_christmas",
+      "label": "天空圣诞快乐红色英文字样",
+      "runtimeSelector": {
+        "semanticId": "scene.sky_merry_christmas"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [
+        {
+          "key": "重播圣诞祝福",
+          "parameters": []
+        }
+      ],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "skyEntity",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true,
+        "actionHandlers": [
+          {
+            "key": "重播圣诞祝福",
+            "body": "{\r\n                        controller.soundDirector.playSantaGreeting()\r\n                        true\r\n                    }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "contractId": "entity:802153fb5ee07c86",
+      "semanticAnchor": "802153fb5ee07c86",
+      "kind": "entity",
+      "source": {
+        "file": "app/src/main/java/com/example/santadoormr/pa7c92e14/content/HomeStage.kt",
+        "line": 345,
+        "endLine": 350,
+        "symbol": "attachWorldPanelsAndAccessibility"
+      },
+      "semanticId": "scene.door_candidate",
+      "label": "现实房间门框锚点",
+      "runtimeSelector": {
+        "semanticId": "scene.door_candidate"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [
+        {
+          "key": "click",
+          "parameters": []
+        }
+      ],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "doorCandidate",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true,
+        "actionHandlers": [
+          {
+            "key": "click",
+            "body": "{\r\n            controller.confirmSelectedDoor()\r\n            true\r\n        }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "contractId": "entity:9b2604ccf9519960",
+      "semanticAnchor": "9b2604ccf9519960",
+      "kind": "entity",
+      "source": {
+        "file": "app/src/main/java/com/example/santadoormr/pa7c92e14/content/HomeStage.kt",
+        "line": 364,
+        "endLine": 369,
+        "symbol": "attachWorldPanelsAndAccessibility"
+      },
+      "semanticId": "scene.door_handle",
+      "label": "发光黄铜门把手",
+      "runtimeSelector": {
+        "semanticId": "scene.door_handle"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [
+        {
+          "key": "click",
+          "parameters": []
+        }
+      ],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "doorHandle",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true,
+        "actionHandlers": [
+          {
+            "key": "click",
+            "body": "{\r\n            controller.openDoorByHandle()\r\n            true\r\n        }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "contractId": "entity:78d622c8c336c011",
+      "semanticAnchor": "78d622c8c336c011",
+      "kind": "entity",
+      "source": {
+        "file": "app/src/main/java/com/example/santadoormr/pa7c92e14/content/HomeStage.kt",
+        "line": 383,
+        "endLine": 389,
+        "symbol": "attachWorldPanelsAndAccessibility"
+      },
+      "semanticId": "scene.gift_box",
+      "label": "圣诞老人的平安夜礼盒",
+      "runtimeSelector": {
+        "semanticId": "scene.gift_box"
+      },
+      "stateSources": [
+        "value"
+      ],
+      "actions": [
+        {
+          "key": "click",
+          "parameters": []
+        }
+      ],
+      "binding": {
+        "kind": "spatial",
+        "ownerExpression": "giftBox",
+        "sdkComponentDeclaration": true,
+        "sdkActionRegistration": true,
+        "actionHandlers": [
+          {
+            "key": "click",
+            "body": "{\r\n            if (controller.phase == ExperiencePhase.GIFT_UNWRAPPED_CELEBRATION) controller.changeSnow()\r\n            else controller.receiveAndUnwrapGift()\r\n            true\r\n        }",
+            "symbols": [
+              "attachWorldPanelsAndAccessibility"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "unresolved": []
+}

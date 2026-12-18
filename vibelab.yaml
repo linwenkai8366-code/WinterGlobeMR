@@ -1,0 +1,29 @@
+app:
+  name: 掌中雪景球
+  slogan: 轻触水晶球，让漫天飞雪聚成一颗心。
+  description: 打开圣诞礼物，让雪花飘进房间。轻触水晶球，在飘雪、爱心和雪花倒流三种效果之间切换。
+  tags:
+    - vibelab_server_vibe_app_tag_media_entertainment
+  category: application
+  icon: listing/icon.png
+  landscape: listing/0.jpg
+  detail_images:
+    - listing/1.jpg
+    - listing/2.jpg
+  videos:
+    - file: listing/demo.mp4
+      cover: listing/demo.jpg
+version:
+  name: "1.0"
+  notes: 参加「圣诞空间奇境」征集赛
+  contact_email: ""
+  review_notes: ""
+build:
+  repo_url: https://github.com/linwenkai8366-code/WinterGlobeMR
+  repo_visibility: private
+  tech_stack: android_spatial
+  ai_tool: Codex CLI
+  ai_model: GPT
+  features:
+    - mixed_reality
+  teammates: []
