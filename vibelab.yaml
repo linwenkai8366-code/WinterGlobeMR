@@ -1,7 +1,7 @@
 app:
   name: 掌中雪景球
-  slogan: 轻触水晶球，让漫天飞雪聚成一颗心。
-  description: 打开圣诞礼物，让雪花飘进房间。轻触水晶球，在飘雪、爱心和雪花倒流三种效果之间切换。
+  slogan: 摇一摇水晶球，让雪松、小火车和极光来到客厅。
+  description: 水晶球里藏着一座下雪的小木屋。轻触水晶球，看金星松树飞出玻璃罩，在房间里长成雪景岛。点亮雪松，等蒸汽小火车送来三份礼盒。依次打开礼盒，让小雪人围着篝火取暖、驯鹿雪橇绕屋飞行，再抬头看极光铺满夜空。
   tags:
     - vibelab_server_vibe_app_tag_media_entertainment
   category: application
@@ -10,14 +10,15 @@ app:
   detail_images:
     - listing/1.jpg
     - listing/2.jpg
+    - listing/3.jpg
   videos:
     - file: listing/demo.mp4
       cover: listing/demo.jpg
 version:
-  name: "1.0"
+  name: "2.2"
   notes: 参加「圣诞空间奇境」征集赛
   contact_email: ""
-  review_notes: ""
+  review_notes: 轻触水晶球，点亮雪松，等待小火车到站，再分别打开红、绿、蓝三份礼盒。可使用下方按钮操作。
 build:
   repo_url: https://github.com/linwenkai8366-code/WinterGlobeMR
   repo_visibility: private
