@@ -12,8 +12,8 @@ android {
         applicationId = "com.kevinplayvr.winterglobe"
         minSdk = 35
         targetSdk = 35
-        versionCode = 8
-        versionName = "2.2"
+        versionCode = 9
+        versionName = "2.2.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters.add(if (providers.gradleProperty("emulator").isPresent) "x86_64" else "arm64-v8a") }

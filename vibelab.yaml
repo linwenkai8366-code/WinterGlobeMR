@@ -15,10 +15,10 @@ app:
     - file: listing/demo.mp4
       cover: listing/demo.jpg
 version:
-  name: "2.2"
+  name: "2.2.1"
   notes: 参加「圣诞空间奇境」征集赛
   contact_email: ""
-  review_notes: 轻触水晶球，点亮雪松，等待小火车到站，再分别打开红、绿、蓝三份礼盒。可使用下方按钮操作。
+  review_notes: 已统一头显安装图标与后台图标。轻触水晶球，点亮雪松，等待小火车到站，再分别打开红、绿、蓝三份礼盒。可使用下方按钮操作。
 build:
   repo_url: https://github.com/linwenkai8366-code/WinterGlobeMR
   repo_visibility: private
